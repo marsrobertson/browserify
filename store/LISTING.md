@@ -12,7 +12,7 @@ Upload `dist/bro-<version>.zip`, made by `npm run package`.
 
 **Summary** (from the manifest): Ends sentences on every page with ", bro." Three levels, up to super duper hyper cyber bro.
 
-**Category:** Pick the closest fun or entertainment category the dashboard offers.
+**Category:** Just for Fun
 
 **Language:** English
 
@@ -60,7 +60,9 @@ Upload `dist/bro-<version>.zip`, made by `npm run package`.
 
 **Data usage:** Google's User Data FAQ says local processing still counts as handling data. So tick **Website content**, since the extension reads page text in order to rewrite it. Then certify the three statements: not sold, not used for unrelated purposes, not used for creditworthiness.
 
-**Privacy policy URL:** the public link to `store/PRIVACY.md` on GitHub, from the branch you publish from.
+**Privacy policy URL:** https://github.com/marsrobertson/browserify/blob/claude/zealous-galileo-q97cus/store/PRIVACY.md
+
+This link breaks if that branch is deleted or renamed. After merging to `main`, change it to the `main` link here and in the dashboard.
 
 ## Distribution tab
 

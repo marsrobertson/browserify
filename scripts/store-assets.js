@@ -1,4 +1,4 @@
-// Makes the Chrome Web Store images in store/: three 1280x800 screenshots and
+// Makes the Chrome Web Store images in store/: two 1280x800 screenshots and
 // the 440x280 small promo tile. Uses the real extension in Chromium, so the
 // screenshots show what it actually does. `npm run store-assets`
 'use strict';
